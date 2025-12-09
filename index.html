@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaction Color Switch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Reaction Color Switch</h1>
+
+    <div class="card">
+        <p id="colorDisplay">ROUGE</p>
+    </div>
+
+    <p id="instruction">Appuie sur la couleur affichée (et non sur le mot).</p>
+
+    <div id="keys">
+        <div class="key k-red" onclick="handleAnswer('Rouge')">A<span>Rouge</span></div>
+        <div class="key k-blue" onclick="handleAnswer('Bleu')">S<span>Bleu</span></div>
+        <div class="key k-green" onclick="handleAnswer('Vert')">D<span>Vert</span></div>
+        <div class="key k-yellow" onclick="handleAnswer('Jaune')">F<span>Jaune</span></div>
+    </div>
+
+    <div id="info">
+        <p>Score : <span id="score">0</span></p>
+        <p>Temps de réaction : <span id="reaction">0</span> ms</p>
+        <p>Erreurs : <span id="errors">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
